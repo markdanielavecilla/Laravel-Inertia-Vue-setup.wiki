@@ -4,18 +4,18 @@
 once done installing the laravel. install the inertia (server side)
 * composer require inertiajs/inertia-laravel
 * make a new blade template and name it ## app.blade.php and paste this line of code
-`<!DOCTYPE html>`
-`<html>`
-  `<head>`
-    `<meta charset="utf-8" />`
-    `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />`
-    `@vite('resources/js/app.js')`
-    `@inertiaHead`
-  `</head>`
-  `<body>`
-    `@inertia`
-  `</body>`
-`</html>`
+`<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    @vite('resources/js/app.js')
+    @inertiaHead
+  </head>
+  <body>
+    @inertia
+  </body>
+</html>`
 * next is create this middleware ## php artisan inertia:middleware _once done, go to the App/Http/Kernel.php_ inside there find the middleware group. in the 'web' paste this class: \App\Http\Middleware\HandleInertiaRequests::class,
 
 # Install the inertia on client side
