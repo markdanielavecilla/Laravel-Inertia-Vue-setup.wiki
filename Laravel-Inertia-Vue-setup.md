@@ -18,7 +18,9 @@ once done installing the laravel. install the inertia (server side)
   </body>
 </html>
 ```
-* next is create this middleware: **php artisan inertia:middleware** _once done, go to the App/Http/Kernel.php_ inside there find the middleware group. in the 'web' paste this class: \App\Http\Middleware\HandleInertiaRequests::class,
+* next is create this middleware: **php artisan inertia:middleware** 
+* _once done, go to the App/Http/Kernel.php_ inside there find the middleware group. 
+* in the 'web' paste this class: \App\Http\Middleware\HandleInertiaRequests::class,
 
 # Install the inertia on client side
 * first install the vuejs using **npm install vue@latest**
